@@ -1,0 +1,59 @@
+module
+public import Erdos197Density.Rows.ShortCoverWalk.MaskBatch
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L0B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L0B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L0B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L0B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L0B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L0B5
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L1B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L1B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L1B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L1B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L1B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L1B5
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L2B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L2B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L2B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L2B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L2B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L2B5
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L3B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L3B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L3B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L3B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L3B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L3B5
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L4B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L4B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L4B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L4B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L4B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L4B5
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L5B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L5B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L5B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L5B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L5B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L5B5
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L6B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L6B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L6B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L6B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L6B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L6B5
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L7B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L7B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L7B2
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L7B3
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L7B4
+import Erdos197Density.Rows.ShortCoverChecks.Packed0543L7B5
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+namespace Erdos197Density.Rows.ShortCover.ShortCoverChecks
+public theorem family_0543 : Walk.MaskBatch 21 [(false, 8, 21)] false 21 4 0 0 1 :=
+  by pack_masks Entry0543
+
+end Erdos197Density.Rows.ShortCover.ShortCoverChecks

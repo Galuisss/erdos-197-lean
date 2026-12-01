@@ -1,0 +1,27 @@
+module
+public import Erdos197Density.Rows.ShortCoverWalk.MaskBatch
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L0B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L0B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L1B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L1B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L2B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L2B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L3B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L3B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L4B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L4B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L5B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L5B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L6B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L6B1
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L7B0
+import Erdos197Density.Rows.ShortCoverChecks.Packed0943L7B1
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+
+namespace Erdos197Density.Rows.ShortCover.ShortCoverChecks
+public theorem family_0943 : Walk.MaskBatch 55 [(false, 48, 9)] true 55 2 0 0 1 :=
+  by pack_masks Entry0943
+
+end Erdos197Density.Rows.ShortCover.ShortCoverChecks

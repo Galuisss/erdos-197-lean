@@ -1,0 +1,16 @@
+module
+public import Erdos197Density.Rows.CompleteBatch.Check
+meta import ShortCoverLiterals
+import Erdos197Density.Rows.CompleteBatch.Data.Table098
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace Erdos197Density.Rows.CompleteBatch
+
+namespace Table106
+-- Binary input SHA-256 f2d75f5fb78d584f2d9e3b3340572c4ba4b7587e9811313ba11c1be2d6e4bbba
+nat_blobs "Table106.bin" [c0 : 3892, c1 : 3892, c2 : 3892, c3 : 3892, c4 : 3892, c5 : 3892, c6 : 3892, c7 : 3892, c8 : 3892, c9 : 3892, c10 : 3892, c11 : 3892, c12 : 3892, c13 : 3892, c14 : 3892, c15 : 3892, c16 : 3892, c17 : 3892, c18 : 3892, c19 : 3892, c20 : 3892, c21 : 3892, c22 : 3892, c23 : 3892, c24 : 3892, c25 : 3892, c26 : 3892, c27 : 3892, c28 : 3892, c29 : 3892, c30 : 3892, c31 : 3892, c32 : 3892, c33 : 3892, c34 : 3892, c35 : 3892, c36 : 3892, c37 : 3892, c38 : 3892, c39 : 3892, c40 : 3892, c41 : 3892, c42 : 3892, c43 : 3892, c44 : 3892, c45 : 3892, c46 : 3892, c47 : 3892, c48 : 3892, c49 : 3892, c50 : 3892, c51 : 3892, c52 : 3892, c53 : 3892, c54 : 3892, c55 : 3892, c56 : 3892, c57 : 3892, c58 : 3892, c59 : 3892, c60 : 3892, c61 : 3892, c62 : 3892, c63 : 3892, c64 : 3892, c65 : 3892, c66 : 3892, c67 : 3892, c68 : 3892, c69 : 3892, c70 : 3892, c71 : 3892, c72 : 3892, c73 : 3892, c74 : 3892, c75 : 3892, c76 : 3892, c77 : 3892, c78 : 3892, c79 : 3892, c80 : 3892, c81 : 3892, c82 : 3892, c83 : 3892, c84 : 3892, c85 : 3892, c86 : 3892, c87 : 3892, c88 : 3892, c89 : 3892, c90 : 3892, c91 : 3892, c92 : 3892, c93 : 3892, c94 : 3892, c95 : 3892, c96 : 3892, c97 : 3892, c98 : 3892, c99 : 3892, c100 : 3892, c101 : 3892, c102 : 3892, c103 : 3892, c104 : 3892, c105 : 3892]
+end Table106
+public noncomputable def t106 : Table := ⟨31130, [Table106.c0, Table106.c1, Table106.c2, Table106.c3, Table106.c4, Table106.c5, Table106.c6, Table106.c7, Table106.c8, Table106.c9, Table106.c10, Table106.c11, Table106.c12, Table106.c13, Table106.c14, Table106.c15, Table106.c16, Table106.c17, Table106.c18, Table106.c19, Table106.c20, Table106.c21, Table106.c22, Table106.c23, Table106.c24, Table106.c25, Table106.c26, Table106.c27, Table106.c28, Table106.c29, Table106.c30, Table106.c31, Table106.c32, Table106.c33, Table106.c34, Table106.c35, Table106.c36, Table106.c37, Table106.c38, Table106.c39, Table106.c40, Table106.c41, Table106.c42, Table106.c43, Table106.c44, Table106.c45, Table106.c46, Table106.c47, Table106.c48, Table106.c49, Table106.c50, Table106.c51, Table106.c52, Table106.c53, Table106.c54, Table106.c55, Table106.c56, Table106.c57, Table106.c58, Table106.c59, Table106.c60, Table106.c61, Table106.c62, Table106.c63, Table106.c64, Table106.c65, Table106.c66, Table106.c67, Table106.c68, Table106.c69, Table106.c70, Table106.c71, Table106.c72, Table106.c73, Table106.c74, Table106.c75, Table106.c76, Table106.c77, Table106.c78, Table106.c79, Table106.c80, Table106.c81, Table106.c82, Table106.c83, Table106.c84, Table106.c85, Table106.c86, Table106.c87, Table106.c88, Table106.c89, Table106.c90, Table106.c91, Table106.c92, Table106.c93, Table106.c94, Table106.c95, Table106.c96, Table106.c97, Table106.c98, Table106.c99, Table106.c100, Table106.c101, Table106.c102, Table106.c103, Table106.c104, Table106.c105]⟩
+
+end Erdos197Density.Rows.CompleteBatch

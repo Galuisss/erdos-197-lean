@@ -1,0 +1,23 @@
+module
+public import Erdos197Density.Rows.CompleteBatch.Data.Table080
+import all Erdos197Density.Rows.CompleteBatch.Data.Table080
+meta import ShortCoverLiterals
+public import Erdos197Density.Rows.CompleteBatch.Data.Table079
+import all Erdos197Density.Rows.CompleteBatch.Data.Table079
+import Erdos197Density.Rows.CompleteBatch.Data.Check072
+
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+namespace Erdos197Density.Rows.CompleteBatch
+
+namespace Check080
+-- Binary input SHA-256 7d1594c6365f1ef25f2a4e133ff8ec7250b02ff9713d75c743c7d46c6b6e1878
+nat_blobs "Check080.bin" [keep0 : 2066, m0_1 : 2066, m0_2 : 2066, m0_4 : 2066, m0_8 : 2066, m0_16 : 2066, m0_32 : 2066, m0_64 : 2066, m0_128 : 2066, m0_256 : 2066, m0_512 : 2066, m0_1024 : 2066, m0_2048 : 2066, m0_4096 : 2066, keep1 : 2066, m1_1 : 2066, m1_2 : 2066, m1_4 : 2066, m1_8 : 2066, m1_16 : 2066, m1_32 : 2066, m1_64 : 2066, m1_128 : 2066, m1_256 : 2066, m1_512 : 2066, m1_1024 : 2066, m1_2048 : 2066, m1_4096 : 2066]
+private noncomputable def half0 : Half := ⟨keep0, [⟨0, 1, 80, unpackEdges 68 0x4f2801284f2a052a4f2c092c4f2e0d2e4f3011304f3215324f3419344f364f384f3a4f3c4f3e4f404f424f444f464f484f4a4f4c4f4e4d4e4b4c494a47484546434441423f403d3e3b3c393a37383536333431322f302d2e2b2c292a27282526232421221f201d1e1b1c191a17181516131411120f100d0e0b0c090a070805060304030201020100⟩, ⟨1, 2, 40, unpackEdges 34 0x271401142716051627180918271a271c271e27202722272427262526232421221f201d1e1b1c191a17181516131411120f100d0e0b0c090a070805060304030201020100⟩, ⟨3, 4, 20, unpackEdges 19 0x130a010a130c050c130e1310131211120f100d0e0b0c090a0708050605040304030201020100⟩, ⟨7, 8, 10, unpackEdges 9 0x90609080708050605040304030201020100⟩, ⟨15, 16, 5, unpackEdges 3 0x30401020100⟩], [⟨1, m0_1⟩, ⟨2, m0_2⟩, ⟨4, m0_4⟩, ⟨8, m0_8⟩, ⟨16, m0_16⟩, ⟨32, m0_32⟩, ⟨64, m0_64⟩, ⟨128, m0_128⟩, ⟨256, m0_256⟩, ⟨512, m0_512⟩, ⟨1024, m0_1024⟩, ⟨2048, m0_2048⟩, ⟨4096, m0_4096⟩]⟩
+private noncomputable def half1 : Half := ⟨keep1, [⟨0, 1, 80, unpackEdges 68 0x4f2801284f2a052a4f2c092c4f2e0d2e4f3011304f3215324f3419344f364f384f3a4f3c4f3e4f404f424f444f464f484f4a4f4c4f4e4d4e4b4c494a47484546434441423f403d3e3b3c393a37383536333431322f302d2e2b2c292a27282526232421221f201d1e1b1c191a17181516131411120f100d0e0b0c090a070805060304030201020100⟩, ⟨1, 2, 40, unpackEdges 34 0x271401142716051627180918271a271c271e27202722272427262526232421221f201d1e1b1c191a17181516131411120f100d0e0b0c090a070805060304030201020100⟩, ⟨3, 4, 20, unpackEdges 19 0x130a010a130c050c130e1310131211120f100d0e0b0c090a0708050605040304030201020100⟩, ⟨7, 8, 10, unpackEdges 9 0x90609080708050605040304030201020100⟩, ⟨15, 16, 5, unpackEdges 3 0x30401020100⟩], [⟨1, m1_1⟩, ⟨2, m1_2⟩, ⟨4, m1_4⟩, ⟨8, m1_8⟩, ⟨16, m1_16⟩, ⟨32, m1_32⟩, ⟨64, m1_64⟩, ⟨128, m1_128⟩, ⟨256, m1_256⟩, ⟨512, m1_512⟩, ⟨1024, m1_1024⟩, ⟨2048, m1_2048⟩, ⟨4096, m1_4096⟩]⟩
+public theorem link : Link 79 t079 t080 := ⟨8631, half0, half1, by decide +kernel⟩
+@[expose] public def goals : List (Bool × Nat × Nat) := [(true, 4, 112), (true, 8, 56), (false, 16, 8), (false, 32, 12), (false, 64, 8)]
+public theorem scores : goals.all (fun (joint,q,u) => scoreOK t080 80 joint q u) = true := by decide +kernel
+end Check080
+
+end Erdos197Density.Rows.CompleteBatch

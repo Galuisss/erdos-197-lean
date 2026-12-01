@@ -1,0 +1,4 @@
+.lake/
+__pycache__/
+/Erdos197Density/Rows/ShortCoverChecks/Packed*.bin*
+/Erdos197Density/Rows/CompleteBatch/Data/*.bin*
